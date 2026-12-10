@@ -1,4 +1,4 @@
-# clawhunt-2930-watch-roster：上线后 14 天值守排班（可交付文档）
+# clawhunt-2930-oncall-roster：上线后 14 天值守排班（可交付文档）
 
 > 本仓库是【S4-GO-017】上线后 14 天值守排班的**可交付文档**：值守方案 + 排班表模板 + 14 天虚构代号排班示例 + 覆盖率核对表 + 升级联络链图，并附一个只用标准库的 Python 校验脚本，用来核对「每个班次 4 个角色齐全、值班人与备岗代号有效、时间轴无空档、连续工时不超过 12 小时、夜班后休息不少于 8 小时」。
 > 仓库内所有日期、环境、代号均为虚构示例。
@@ -17,6 +17,7 @@
 | `tests/test_check_roster.py` | 9 个用例：1 个基线 + 8 个故意改坏的反例 |
 | `docs/checks/roster-check.log` | 校验脚本真实运行输出（证据） |
 | `docs/checks/unittest.log` | 单元测试真实运行输出（证据） |
+| `evidence/01-check.log`、`evidence/02-unittest.log`、`evidence/03-coverage.md` | 本次交付现场重跑的校验器输出 / 单元测试输出 / 覆盖率核对表生成结果 |
 
 ## 2. 值守口径速览
 
